@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import FeatureCard from '../components/FeatureCard.jsx'
 import './Home.css'
 
 function Home() {
@@ -16,6 +17,7 @@ function Home() {
         </Link>
       </section>
 
+      {/* OLD VERSION (kept for learning): cards written out by hand, no component
       <section className="features">
         <h2 className="features__title">Explore More</h2>
 
@@ -49,6 +51,30 @@ function Home() {
               Explore &rarr;
             </Link>
           </div>
+        </div>
+      </section>
+      */}
+
+      {/* NEW VERSION: one reusable FeatureCard component, data passed in as props */}
+      <section className="features">
+        <h2 className="features__title">Explore More</h2>
+
+        <div className="features__grid">
+          <FeatureCard
+            title="Daily Photo"
+            description="NASA's astronomy picture of the day, with the story behind it."
+            to="/daily-photo"
+          />
+          <FeatureCard
+            title="Mars Rovers"
+            description="Browse photos taken by rovers on the surface of Mars."
+            to="/mars-rovers"
+          />
+          <FeatureCard
+            title="Asteroids"
+            description="Track asteroids passing near Earth and learn about their orbits."
+            to="/asteroids"
+          />
         </div>
       </section>
     </>

@@ -75,7 +75,7 @@
   gap: 1.5rem;
 }
 
-.features__card {
+/*.features__card {
   background-color: var(--surface);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 16px;
@@ -110,4 +110,4 @@
 
 .features__card-button:hover {
   text-decoration: underline;
-}
+}*/
